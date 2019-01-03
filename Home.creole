@@ -1,2 +1,4 @@
 Верстка главной страницы сайта с использованием Bootstrap на основе [OptimizedHTML-4](https://github.com/agragregra/OptimizedHTML-4.git)
 
+[Image alt](https://github.com/kashey44/panels-bs4-adaptive-tmp/raw/master/panels-bs4-adaptive-tmp/areapanels-index.jpg)
+
