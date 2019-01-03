@@ -2,3 +2,4 @@
 
 [Image alt](https://github.com/kashey44/panels-bs4-adaptive-tmp/blob/master/areapanels-index.jpg)
 
+{{https://github.com/kashey44/panels-bs4-adaptive-tmp/blob/master/areapanels-index.jpg|design}}
